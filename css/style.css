@@ -1,0 +1,37 @@
+/*=================================================================================
+Proyecto: Heart
+Version: V2
+Archivo: style.css
+Autor: Nelav_404
+Sprint: SP-001
+Nombre: Infraestructura inicial
+Descripcion:
+    Hoja de estilos principal del proyecto.
+    Define la apariencia general de la aplicación
+================================================================================*/
+
+/* -  Reset general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* -  Cuerpo del documento */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* -  Contenedor principal */
+
+#app{
+    text-align: center;
+}
