@@ -3,24 +3,27 @@ Proyecto: Heart
 Version: V2
 Archivo: app.js
 Autor: Nelav_404
-Sprint: SP-001
-Nombre: Infraestructura inicial
+Sprint: SP-002
+Nombre: Base visual del proyecto
 Estado: en desarrollo
 -----------------------------------------------------------
 Descripcion:
-    Desde este archivo se inicializarán los modulos que conformarán el Heart V2.
+    Inicializa la aplicacion y verifica que la estructura principal se haya cargado correctamente.
 =================================================================================*/
 
 /**
- * --------------------------------------------------
- * Inicializa la aplicación.
- * Descripción:  
- *      Punto de inicio del proyecto.
- *      Actualmente verifica que la aplicación se haya cargado correctamente.
- * ---------------------------------------------------
+ * Inicializa la aplicacion.
+ * Verifica que los contenedores principales existan en el DOM.
  */
 
 function init() {
+
+    const heartContainer = document.getElementById("heart-container");
+    const messageContainer = document.getElementById("message-container");
+
+    console.log("Heart Container: ", heartContainer);
+    console.log("Message Container: ", messageContainer);
+    
     console.log("Heart V2 iniciado correctamente. ❤️")
 }
 

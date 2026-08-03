@@ -84,3 +84,47 @@ Todos los archivos incluirán:
 - Funciones documentadas.
 
 Este estándar será obligatorio para todo el proyecto.
+
+------------------------------------------------------------------------------------------
+
+Sprint 2 = SP-002
+
+Nombre: Base visual del proyecto.
+
+Estado: en planificación.
+
+Fecha: 02 / 08 / 2026
+
+Objetivo: Crear la primera versión visual de la aplicación web que sservira como lienzo para construir el corazón. 
+-Todavia no vamos a dibujar el corazon. 
+-Todavia no vamos a usar SVG. 
+-Todavia no vamos a programar animaciones.
+Este sprint es únicamene para construir el escenario donde aparecerá el corazón.
+
+Archivos modificados: 
+    - index
+    - css/style.css
+    - js/app.js
+
+Criterios de aceptación:
+    - pagina completamente centrada.
+    - area reservada para el corazón.
+    - area reservada para la frase.
+    - diseño adaptable a distintas resoluciones (responsive basico)
+    - sin errores en consola.
+    - todo documentado.
+    - commit realizado.
+    - push realizado.
+
+Riesgos: por ahora ninguno.
+
+Problemas encontrados: Ninguno.
+
+Solución aplicada: Se diseño una estructura HTML modular basada en contenedores independietes para facilitar la futura integración del corazon y del mensaje.
+
+Commit:
+
+Observaciones: Se definio la separación entre:
+        - contenedor del corazon.
+        - contenedor del mensaje.
+Esta organización facilitara el desarrollo de los siguientes sprints.

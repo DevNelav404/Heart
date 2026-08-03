@@ -3,8 +3,8 @@ Proyecto: Heart
 Version: V2
 Archivo: style.css
 Autor: Nelav_404
-Sprint: SP-001
-Nombre: Infraestructura inicial
+Sprint: SP-002
+Nombre: Base visual del proyecto
 Descripcion:
     Hoja de estilos principal del proyecto.
     Define la apariencia general de la aplicación
@@ -18,12 +18,11 @@ Descripcion:
     box-sizing: border-box;
 }
 
-/* -  Cuerpo del documento */
+/* -  Cuerpo de la pagina */
 
 body {
     font-family: Arial, Helvetica, sans-serif;
     background: #f5f5f5;
-    color: #222;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -33,5 +32,28 @@ body {
 /* -  Contenedor principal */
 
 #app{
+    width: min(900px, 95%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+}
+
+/* - Contenedor del corazon  */
+
+#heart-container {
+    width: 600px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #cfcfcf;
+}
+
+/* - Contenedor del mensaje  */
+
+#message-container {
+    width: 100%;
     text-align: center;
+    min-height: 70px;
 }
