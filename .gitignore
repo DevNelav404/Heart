@@ -1,0 +1,25 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+
+.venv/
+venv/
+env/
+
+# Archivos de configuración local
+
+.env
+
+# Visual Studio Code
+
+.vscode/
+
+# Sistema operativo
+
+.DS_Store
+Thumbs.db
+desktop.ini
