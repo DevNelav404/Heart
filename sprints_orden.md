@@ -39,9 +39,11 @@ Proyectos-Python/
 ├── README.md
 └── .gitignore
 
-## Commit
+## Estado: CERRADO
 
-chore(SP-001): reorganiza estructura inicial del proyecto
+## Commit: 643c94b
+
+## Mensaje: chore(SP-001): reorganiza estructura inicial del proyecto
 
 ----------------------------------------------
 
@@ -67,20 +69,22 @@ fuente
 
 Vamos a separarlo.
 
-Objetivo
+# Objetivo
 
 Convertir Heart en un proyecto independiente y reutilizable.
 
-Vamos a crear
+- Vamos a crear
+
 proyectos/
 └── Heart/
-    ├── model.py
-    ├── turtle_renderer.py
-    ├── frases.json
-    ├── colores.json
+    ├── model.py ✓
+    ├── turtle_renderer.py ✓
+    ├── frases.json ✓
+    ├── colores.json ✓
     ├── fonts/
     └── README.md
-Resultado
+
+- Resultado
 
 Python seguirá funcionando.
 
@@ -99,8 +103,10 @@ Aquí no vamos a cambiar todavía el aspecto del corazón.
 
 Primero debemos conseguir que la separación funcione.
 
-Commit
-refactor(SP-002): separa modelo y renderizador de Heart
+# Commit
+
+---------------------------------------------
+
 🟢 SP-003 — Definir el modelo geométrico
 
 Este será uno de los sprints más importantes.

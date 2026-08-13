@@ -1,0 +1,79 @@
+{
+    "heart": [
+        {
+            "name": "Rojo",
+            "value": "#E63946"
+        },
+        {
+            "name": "Rosa",
+            "value": "#FF6B81"
+        },
+        {
+            "name": "Violeta",
+            "value": "#8E44AD"
+        },
+        {
+            "name": "Azul",
+            "value": "#3498DB"
+        },
+        {
+            "name": "Celeste",
+            "value": "#5DADE2"
+        },
+        {
+            "name": "Verde",
+            "value": "#2ECC71"
+        },
+        {
+            "name": "Amarillo",
+            "value": "#F1C40F"
+        },
+        {
+            "name": "Naranja",
+            "value": "#E67E22"
+        },
+        {
+            "name": "Negro",
+            "value": "#1C1C1C"
+        },
+        {
+            "name": "Blanco",
+            "value": "#FFFFFF"
+        }
+    ],
+    
+    "line": [
+        {
+            "name": "Negro",
+            "value": "#000000"
+        },
+        {
+            "name": "Blanco",
+            "value": "#FFFFFF"
+        },
+        {
+            "name": "Rojo",
+            "value": "#E63946"
+        },
+        {
+            "name": "Rosa",
+            "value": "#FF6B81"
+        },
+        {
+            "name": "Violeta",
+            "value": "#8E44AD"
+        },
+        {
+            "name": "Azul",
+            "value": "#3498DB"
+        },
+        {
+            "name": "Celeste",
+            "value": "#5DADE2"
+        },
+        {
+            "name": "Verde",
+            "value": "#2ECC71"
+        }
+    ]
+}
